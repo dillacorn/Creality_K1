@@ -1,0 +1,23 @@
+{
+    "base_id": "GFSA04",
+    "filament_settings_id": [
+        "Generic PLA @Creality K1 0.4 nozzle - Copy(1)"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "60"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "inherits": "Generic PLA @Creality K1 0.4 nozzle",
+    "is_custom_defined": "0",
+    "name": "Generic PLA @Creality K1 0.4 nozzle - Copy(1)",
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
+    "version": "26.3.30.18"
+}
